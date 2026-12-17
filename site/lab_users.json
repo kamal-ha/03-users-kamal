@@ -1,5 +1,8 @@
 [
   {"username": "dana", "role": "management"},
   {"username": "yossi", "role": "kitchen"},
-  {"username": "noa", "role": "marketing"}
+  {"username": "noa", "role": "marketing"},
+  {"username": "kamal", "role": "management"},
+  {"username": "lina", "role": "kitchen"},
+  {"username": "adam", "role": "marketing"}
 ]
